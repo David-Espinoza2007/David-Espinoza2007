@@ -8,7 +8,7 @@ I'm studying Ingeniería en Tecnologías Computacionales at Tecnológico de Mont
 
 **1st place, Datathon MICAI 2026**: winner of the *Asistente agéntico para reemplazo de hardware especializado* challenge, set by Emerson. The datathon was organized by the Sociedad Mexicana de Inteligencia Artificial and Tecnológico de Monterrey, with Databricks as sponsor.
 
-The assistant takes a discontinued part, or a plain-language description of what is needed, and recommends active substitutes from the catalog. For each one it gives the price, the stock and a short explanation, and it builds the quote. I built the functional side:
+The assistant takes a discontinued part, or a plain-language description of what is needed, and recommends active substitutes from the catalog. For each one it gives the price, the stock and a short explanation, and it builds the quote. With my team, I worked on the functional side:
 
 - a deterministic matching engine that grades each substitute and checks every recommendation against the datasheets;
 - an agent with tools, running on the Databricks LLM, for technical and inventory questions, with a verifier that rejects quotes and figures not found in the sources;
